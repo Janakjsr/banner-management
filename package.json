@@ -1,0 +1,16 @@
+{
+  "name": "banner-management-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix website && npm install --prefix admin",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:website": "npm run dev --prefix website",
+    "dev:admin": "npm run dev --prefix admin"
+  },
+  "workspaces": [
+    "backend",
+    "website",
+    "admin"
+  ]
+}
